@@ -3,8 +3,9 @@
 celld runs Cloudflare Workers and Durable Objects on infrastructure you
 control. This template runs a celld node with a Railway Bucket for durable
 storage, a volume for local state, and a starter page, with every variable
-configured for you. celld is alpha software, so back up important data and
-read the release notes before upgrading.
+configured for you.
+
+**Upstream status:** [Upstream celld development moved to workerd](https://github.com/denoland/celld), and there will be no further celld releases. This template remains pinned to celld 0.6.3. Use it for evaluation or existing installs, not new production deployments. Back up your data before changing an existing install; workerd is not a verified drop-in replacement for its Bucket or volume data.
 
 ## About Hosting celld
 

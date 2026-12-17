@@ -6,8 +6,8 @@
 A Railway template for running [celld](https://celld.dev), a self-hosted
 runtime for Cloudflare Workers and Durable Objects.
 
-celld is alpha software. Back up important data and test upgrades before using
-it in production.
+> [!WARNING]
+> [Upstream celld development moved to workerd](https://github.com/denoland/celld), and there will be no further celld releases. This template remains pinned to celld 0.6.3. Use it for evaluation or existing installs, not new production deployments. Back up your data before changing an existing install; workerd is not a verified drop-in replacement for its Bucket or volume data.
 
 ## Deploy
 
